@@ -1,0 +1,98 @@
+channel_set,journeys,conversions,revenue
+Organic Search,297729,2808,228162.15
+Social,210015,69,2840.95
+Direct,102676,1700,279376.77
+Referral,56343,3837,411425.74
+Paid Search,14024,333,22955.31
+Affiliates,11841,8,591.38
+Organic Search|Referral,4062,329,32879.2
+Organic Search|Paid Search,3336,146,16963.63
+Direct|Referral,2773,364,71459.47
+Direct|Organic Search,2549,96,28418.88
+Display,1745,77,8071.23
+Display|Organic Search,1093,34,6302.2
+Organic Search|Social,1033,14,717.79
+Affiliates|Organic Search,573,2,22.99
+Affiliates|Referral,546,1,21.29
+Direct|Social,450,7,454.45
+Referral|Social,396,19,923.05
+Display|Referral,368,49,5049.48
+Direct|Paid Search,332,13,2275.17
+Direct|Display,236,6,471.24
+Direct|Organic Search|Referral,235,22,6478.26
+Affiliates|Direct,214,0,0
+Paid Search|Referral,199,28,2452.6
+Display|Paid Search,180,6,1517.37
+Display|Organic Search|Paid Search,128,6,312.11
+Organic Search|Referral|Social,117,3,504.57
+Paid Search|Social,107,0,0
+Organic Search|Paid Search|Referral,98,14,1135.59
+Affiliates|Organic Search|Referral,96,1,49.95
+Display|Organic Search|Referral,84,7,306.63
+Direct|Organic Search|Paid Search,66,1,567.03
+Display|Social,49,0,0
+Direct|Referral|Social,40,1,64.75
+Direct|Display|Organic Search,38,6,383.69
+Direct|Organic Search|Social,35,1,33.47
+Direct|Display|Referral,27,2,178.6
+Affiliates|Social,25,0,0
+Affiliates|Direct|Organic Search,23,0,0
+(Other)|Organic Search,21,0,0
+(Other),21,1,9.99
+Organic Search|Paid Search|Social,19,0,0
+Affiliates|Direct|Referral,18,0,0
+Affiliates|Paid Search,17,0,0
+Direct|Paid Search|Referral,14,1,17.59
+Direct|Display|Paid Search,11,0,0
+(Other)|Referral,11,0,0
+Direct|Organic Search|Paid Search|Referral,8,0,0
+Direct|Organic Search|Referral|Social,8,0,0
+Display|Organic Search|Social,7,0,0
+Display|Paid Search|Referral,7,2,195.25
+Affiliates|Organic Search|Paid Search,7,1,96.76
+(Other)|Direct,7,0,0
+Affiliates|Organic Search|Social,7,0,0
+Paid Search|Referral|Social,6,1,33.59
+Affiliates|Referral|Social,6,0,0
+Direct|Display|Organic Search|Paid Search,6,0,0
+(Other)|Display|Organic Search,6,0,0
+Direct|Display|Organic Search|Referral,6,2,126.83
+Display|Referral|Social,5,0,0
+Display|Organic Search|Paid Search|Referral,5,0,0
+Affiliates|Direct|Organic Search|Referral,4,0,0
+Organic Search|Paid Search|Referral|Social,4,0,0
+Display|Paid Search|Social,4,1,10.99
+Affiliates|Display|Organic Search,3,0,0
+Affiliates|Paid Search|Referral,3,0,0
+(Other)|Direct|Organic Search,2,0,0
+(Other)|Paid Search,2,0,0
+(Other)|Organic Search|Paid Search,2,0,0
+Display|Organic Search|Paid Search|Social,2,1,285.74
+Affiliates|Display,2,0,0
+Direct|Paid Search|Social,2,0,0
+(Other)|Organic Search|Referral,2,0,0
+Affiliates|Organic Search|Referral|Social,2,0,0
+(Other)|Display|Organic Search|Paid Search,2,0,0
+Affiliates|Direct|Social,2,0,0
+Direct|Organic Search|Paid Search|Social,2,0,0
+Direct|Paid Search|Referral|Social,2,0,0
+(Other)|Display,2,0,0
+Affiliates|Direct|Referral|Social,1,0,0
+(Other)|Direct|Display|Organic Search,1,0,0
+Affiliates|Direct|Organic Search|Paid Search|Referral,1,0,0
+(Other)|Direct|Paid Search,1,0,0
+Affiliates|Direct|Display|Referral|Social,1,0,0
+Direct|Display|Organic Search|Paid Search|Social,1,0,0
+Affiliates|Paid Search|Social,1,0,0
+Display|Organic Search|Referral|Social,1,1,25.97
+Affiliates|Display|Social,1,0,0
+(Other)|Direct|Organic Search|Referral,1,0,0
+(Other)|Affiliates|Referral,1,0,0
+Affiliates|Display|Organic Search|Referral,1,0,0
+Direct|Display|Organic Search|Paid Search|Referral,1,0,0
+Affiliates|Direct|Display|Organic Search|Referral,1,1,15.19
+(Other)|Display|Organic Search|Referral,1,0,0
+(Other)|Social,1,0,0
+(Other)|Affiliates,1,0,0
+(Other)|Display|Referral,1,0,0
+Affiliates|Display|Referral,1,0,0
